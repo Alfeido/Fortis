@@ -73,9 +73,10 @@ if ($LASTEXITCODE -ne 0) {
         return ($LASTEXITCODE -eq 0)
     }
     
-
+    $ErrorActionPreference = "Continue"
     Invoke-Native { & $venvPy -m pip uninstall --disable-pip-version-check --yes llama_cpp_python 2>$null | Out-Null }
     $LASTEXITCODE = 0
+    $ErrorActionPreference = "Stop"
 
     if ($hasNvidia) {
         Write-Host "       NVIDIA GPU detected - trying the CUDA wheel first..."

@@ -603,8 +603,9 @@ async function send() {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ text }),
       });
-      addMsg('assistant', r.text);
       await loadEngagements(); await refreshFiles();
+      addMsg('user', text);
+      addMsg('assistant', r.text);
     } catch (e) { addMsg('assistant', 'Error: ' + e.message); }
     busy = false;
     updateComposerState();
