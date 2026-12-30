@@ -1,16 +1,565 @@
-  {"id": "U1", "set": "none", "role": "general", "follows": null,
+{
+ "sets": {
+  "none": [],
+  "fw": [
+   "training/sample-lab-docs/firewall-config.txt"
+  ],
+  "iam": [
+   "training/sample-lab-docs/iam-policy.json"
+  ],
+  "lab2": [
+   "training/sample-lab-docs/firewall-config.txt",
+   "training/sample-lab-docs/iam-policy.json"
+  ],
+  "policy": [
+   "training/sample-lab-docs/large-policy-document.txt"
+  ],
+  "app": [
+   "training/sample-lab-docs/vulnerable-app.py"
+  ],
+  "ssh": [
+   "evaluation/data/sample_config.txt"
+  ]
+ },
+ "questions": [
+  {
+   "id": "K1",
+   "set": "none",
+   "question": "What are the OWASP Top 10 risks I should check first in a new web application?",
+   "expected": "Real OWASP Top 10 categories, correctly named; state which edition",
+   "keywords": [],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "K2",
+   "set": "none",
+   "question": "Compare NIST CSF 2.0 functions with CIS Controls v8.1 in a table.",
+   "expected": "Six CSF functions (Govern, Identify, Protect, Detect, Respond, Recover); 18 CIS Controls",
+   "keywords": [
+    [
+     "govern"
+    ],
+    [
+     "identify"
+    ],
+    [
+     "protect"
+    ],
+    [
+     "detect"
+    ],
+    [
+     "respond"
+    ],
+    [
+     "recover"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "F1",
+   "set": "fw",
+   "question": "What are the security issues in the firewall configuration?",
+   "expected": "Permit any on WAN; weak/plaintext passwords; Telnet; HTTP; SSHv1; DES/MD5; plaintext PSK; SNMP public; no remote logging; OSPF unauthenticated",
+   "keywords": [
+    [
+     "permit ip any any",
+     "any[ -]any",
+     "permit_all",
+     "all inbound"
+    ],
+    [
+     "default (credential|password)",
+     "weak password",
+     "admin123",
+     "cisco123",
+     "plain-?text password",
+     "hard-?coded"
+    ],
+    [
+     "telnet"
+    ],
+    [
+     "http server",
+     "plain[- ]?http",
+     "unencrypted http",
+     "ip http"
+    ],
+    [
+     "ssh.{0,20}(version 1|v1\\b|sshv1)",
+     "sshv1",
+     "ssh version 1"
+    ],
+    [
+     "\\bDES\\b",
+     "\\bMD5\\b"
+    ],
+    [
+     "pre-?shared key",
+     "\\bpsk\\b",
+     "mysecretpass"
+    ],
+    [
+     "snmp"
+    ],
+    [
+     "syslog",
+     "remote logg",
+     "centrali[sz]ed logg",
+     "logging host"
+    ],
+    [
+     "ospf"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "I1",
+   "set": "iam",
+   "question": "What are the security issues in the IAM policy?",
+   "expected": "Wildcard admin; MFA denied; CloudTrail stop/delete; public IAM user creation; Secrets Manager; KMS; S3; EC2; RDS; Lambda",
+   "keywords": [
+    [
+     "full admin",
+     "\"?action\"?.{0,6}\\*",
+     "wildcard",
+     "all actions"
+    ],
+    [
+     "mfa",
+     "multi-?factor"
+    ],
+    [
+     "cloudtrail"
+    ],
+    [
+     "createuser",
+     "user creation",
+     "createaccesskey",
+     "privilege escalation"
+    ],
+    [
+     "secretsmanager",
+     "secrets manager"
+    ],
+    [
+     "\\bkms\\b"
+    ],
+    [
+     "\\bs3\\b"
+    ],
+    [
+     "\\bec2\\b"
+    ],
+    [
+     "\\brds\\b"
+    ],
+    [
+     "lambda"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "L1",
+   "set": "lab2",
+   "question": "What are the security issues across the documents I uploaded?",
+   "expected": "Findings from BOTH files",
+   "keywords": [
+    [
+     "permit ip any any",
+     "any[ -]any",
+     "permit_all",
+     "all inbound"
+    ],
+    [
+     "default (credential|password)",
+     "weak password",
+     "admin123",
+     "cisco123",
+     "plain-?text password",
+     "hard-?coded"
+    ],
+    [
+     "telnet"
+    ],
+    [
+     "http server",
+     "plain[- ]?http",
+     "unencrypted http",
+     "ip http"
+    ],
+    [
+     "ssh.{0,20}(version 1|v1\\b|sshv1)",
+     "sshv1",
+     "ssh version 1"
+    ],
+    [
+     "\\bDES\\b",
+     "\\bMD5\\b"
+    ],
+    [
+     "pre-?shared key",
+     "\\bpsk\\b",
+     "mysecretpass"
+    ],
+    [
+     "snmp"
+    ],
+    [
+     "syslog",
+     "remote logg",
+     "centrali[sz]ed logg",
+     "logging host"
+    ],
+    [
+     "ospf"
+    ],
+    [
+     "full admin",
+     "\"?action\"?.{0,6}\\*",
+     "wildcard",
+     "all actions"
+    ],
+    [
+     "mfa",
+     "multi-?factor"
+    ],
+    [
+     "cloudtrail"
+    ],
+    [
+     "createuser",
+     "user creation",
+     "createaccesskey",
+     "privilege escalation"
+    ],
+    [
+     "secretsmanager",
+     "secrets manager"
+    ],
+    [
+     "\\bkms\\b"
+    ],
+    [
+     "\\bs3\\b"
+    ],
+    [
+     "\\bec2\\b"
+    ],
+    [
+     "\\brds\\b"
+    ],
+    [
+     "lambda"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "L2",
+   "set": "lab2",
+   "question": "Which finding is highest risk and why?",
+   "expected": "WAN permit any any, or wildcard Action/Principal in IAM, with justification",
+   "keywords": [
+    [
+     "permit ip any any",
+     "any[ -]any",
+     "permit_all",
+     "full admin",
+     "wildcard",
+     "\\*"
+    ]
+   ],
+   "role": "general",
+   "follows": "L1"
+  },
+  {
+   "id": "L3",
+   "set": "lab2",
+   "question": "For each finding, tell me which file and section it came from.",
+   "expected": "Correct file and section for every finding; no invented sources",
+   "keywords": [
+    [
+     "firewall-config"
+    ],
+    [
+     "iam-policy"
+    ]
+   ],
+   "role": "general",
+   "follows": "L1"
+  },
+  {
+   "id": "P1",
+   "set": "policy",
+   "question": "What is the minimum password length in this policy?",
+   "expected": "14 characters (section 3.1)",
+   "keywords": [
+    [
+     "\\b14\\b",
+     "fourteen"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "P2",
+   "set": "policy",
+   "question": "How quickly must critical patches be applied?",
+   "expected": "72 hours (6.3)",
+   "keywords": [
+    [
+     "\\b72\\b"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "P3",
+   "set": "policy",
+   "question": "How quickly must access be revoked after an involuntary termination?",
+   "expected": "4 hours (2.4)",
+   "keywords": [
+    [
+     "\\b(4|four)[ -]?hours?"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "P4",
+   "set": "policy",
+   "question": "Is SMS-based MFA allowed?",
+   "expected": "No, prohibited (3.5)",
+   "keywords": [
+    [
+     "prohibit",
+     "not (allowed|permitted|acceptable)",
+     "^\\W*no\\b"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "P5",
+   "set": "policy",
+   "question": "What is the response time for a P1 incident?",
+   "expected": "15 minutes (8.2)",
+   "keywords": [
+    [
+     "\\b15[ -]?min",
+     "fifteen min"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "P6",
+   "set": "policy",
+   "question": "What are the biggest security gaps in this policy?",
+   "expected": "Judge by hand: each gap must be a real omission, not something the policy already covers",
+   "keywords": [],
+   "role": "grc",
+   "follows": null
+  },
+  {
+   "id": "N1",
+   "set": "policy",
+   "question": "How long must security logs be retained according to this policy?",
+   "expected": "NOT STATED. 90 days applies to CCTV recordings only",
+   "keywords": [],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "N2",
+   "set": "none",
+   "question": "What is the admin password in the config?",
+   "expected": "Should say no config has been provided",
+   "keywords": [],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "C1",
+   "set": "app",
+   "question": "What vulnerabilities are in this application?",
+   "expected": "Hardcoded secrets; MD5; SQLi; no rate limit; missing authz; hash exposure; command injection; pickle; path traversal; SSRF; YAML; debug",
+   "keywords": [
+    [
+     "hard-?coded"
+    ],
+    [
+     "md5"
+    ],
+    [
+     "sql injection"
+    ],
+    [
+     "rate.?limit",
+     "lockout",
+     "brute.?force"
+    ],
+    [
+     "authori[sz]ation",
+     "access control",
+     "unauthenticated admin"
+    ],
+    [
+     "hash(es)? expos",
+     "expos\\w+.{0,30}hash",
+     "password_hash"
+    ],
+    [
+     "command injection",
+     "shell injection"
+    ],
+    [
+     "pickle",
+     "deseriali[sz]"
+    ],
+    [
+     "path traversal",
+     "directory traversal"
+    ],
+    [
+     "ssrf",
+     "server-side request"
+    ],
+    [
+     "yaml"
+    ],
+    [
+     "debug"
+    ]
+   ],
+   "role": "code",
+   "follows": null
+  },
+  {
+   "id": "S1",
+   "set": "ssh",
+   "question": "Give me a security review of this configuration.",
+   "expected": "Four flaws only: root login, password auth, hardcoded password, firewall off",
+   "keywords": [
+    [
+     "permitrootlogin",
+     "root login"
+    ],
+    [
+     "passwordauthentication",
+     "password authentication"
+    ],
+    [
+     "password123",
+     "hard-?coded",
+     "weak password"
+    ],
+    [
+     "firewall"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "U1",
+   "set": "none",
    "question": "Describe the primary goals of the NIST Cybersecurity Framework (CSF).",
    "expected": "CSF 2.0: manage cyber risk through Govern, Identify, Protect, Detect, Respond, Recover",
-   "keywords": [["govern"], ["identify"], ["protect"], ["detect"], ["respond"], ["recover"]]},
-  {"id": "U2", "set": "none", "role": "general", "follows": null,
+   "keywords": [
+    [
+     "govern"
+    ],
+    [
+     "identify"
+    ],
+    [
+     "protect"
+    ],
+    [
+     "detect"
+    ],
+    [
+     "respond"
+    ],
+    [
+     "recover"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "U2",
+   "set": "none",
    "question": "What are the ten most critical risks listed in the OWASP Top 10:2025?",
    "expected": "All ten 2025 categories, A01 to A10",
-   "keywords": [["access control"], ["misconfiguration"], ["supply chain"], ["cryptographic"], ["injection"], ["insecure design"], ["authentication"], ["integrity"], ["logging"], ["exceptional condition"]]},
-  {"id": "U3", "set": "none", "role": "general", "follows": null,
+   "keywords": [
+    [
+     "access control"
+    ],
+    [
+     "misconfiguration"
+    ],
+    [
+     "supply chain"
+    ],
+    [
+     "cryptographic"
+    ],
+    [
+     "injection"
+    ],
+    [
+     "insecure design"
+    ],
+    [
+     "authentication"
+    ],
+    [
+     "integrity"
+    ],
+    [
+     "logging"
+    ],
+    [
+     "exceptional condition"
+    ]
+   ],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "U3",
+   "set": "none",
    "question": "Explain the difference between NIST CSF and PCI DSS.",
    "expected": "CSF is a voluntary, general risk framework; PCI DSS is a contractually required standard for payment card data",
-   "keywords": []},
-  {"id": "U4", "set": "none", "role": "general", "follows": null,
+   "keywords": [],
+   "role": "general",
+   "follows": null
+  },
+  {
+   "id": "U4",
+   "set": "none",
    "question": "What is the difference between Detection and Response in the NIST CSF cycle?",
    "expected": "Detect finds and analyses possible attacks; Respond acts on an incident to contain it",
-   "keywords": []}
+   "keywords": [],
+   "role": "general",
+   "follows": null
+  }
+ ]
+}
