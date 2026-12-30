@@ -1,0 +1,5 @@
+# Test server config (fictional)
+PermitRootLogin yes
+PasswordAuthentication yes
+admin_password = Password123
+firewall_enabled = false

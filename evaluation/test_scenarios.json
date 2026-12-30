@@ -1,0 +1,6 @@
+[
+ {"id": "R1", "name": "Firewall config", "files": ["training/sample-lab-docs/firewall-config.txt"]},
+ {"id": "R2", "name": "IAM policy", "files": ["training/sample-lab-docs/iam-policy.json"]},
+ {"id": "R3", "name": "Vulnerable app", "files": ["training/sample-lab-docs/vulnerable-app.py"]},
+ {"id": "R4", "name": "Four-flaw SSH config", "files": ["evaluation/data/sample_config.txt"]}
+]
