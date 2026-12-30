@@ -645,21 +645,7 @@ async function send() {
     history.push({ role: 'user', content: text });
     history.push({ role: 'assistant', content: acc });
     if (history.length > 16) history = history.slice(-16);
-    // report download links must leave the app shell (pywebview) instead of
-    // navigating the window; open them in the system browser
-    const lastBubble = bubble;
-    if (lastBubble && lastBubble.querySelector('a[href^="/report/download/"]')) {
-      lastBubble.querySelectorAll('a[href^="/report/download/"]').forEach((a) => {
-        a.addEventListener('click', (ev) => {
-          ev.preventDefault();
-          fetch('/api/open-external', {
-            method: 'POST', headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ url: location.origin + a.getAttribute('href') }),
-          }).catch(() => { location.href = a.getAttribute('href'); });
-        });
-      });
-    }
-    status('');
+      status('');
   } catch (e) {
     if (bubble) { bubble.innerHTML = renderMd('⚠️ ' + (e.message || 'Request failed')); enhanceMermaid(bubble); }
     status('Check that a model is loaded (open Model).', true);
@@ -1056,6 +1042,16 @@ input.addEventListener('input', () => {
   input.style.height = Math.min(input.scrollHeight, 180) + 'px';
 });
 $('btn-send').onclick = send;
+
+$('chat-inner').addEventListener('click', (ev) => {
+  const a = ev.target.closest('a[href^="/report/download/"]');
+  if (!a) return;
+  ev.preventDefault();
+  fetch('/api/open-external', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ url: location.origin + a.getAttribute('href') }),
+  }).catch(() => { location.href = a.getAttribute('href'); });
+});
 
 /* startup */
 document.addEventListener('DOMContentLoaded', () => {
