@@ -2,6 +2,7 @@ from typing import List, Dict
 
 from .config import settings
 from . import vectorstore
+from .cve_lookup import build_cve_block
 
 SYSTEM_PERSONA = """You are Fortis, a senior cybersecurity consultant AI. You help clients \
 with security work: reviewing documents, configurations, code, and logs; explaining \
@@ -100,6 +101,12 @@ def build_chat_messages(
     # most recent turns regardless of how much the UI sends.
     history = (history or [])[-_LLM_HISTORY_WINDOW:]
     context = build_context_block(engagement_id, retrieval_query if retrieval_query is not None else user_message)
+
+    # Both texts are checked so a follow-up such as "is it exploited?" still
+    # finds the ID once the query has been condensed.
+    cve_block = build_cve_block(f"{user_message}\n{retrieval_query or ''}")
+    if cve_block:
+        context = f"{cve_block}\n\n{context}"
 
     system_content = SYSTEM_PERSONA
     if role in ROLE_PRESETS:
