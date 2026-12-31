@@ -14,6 +14,7 @@ import asyncio
 import json
 import logging
 import os
+import queue
 import threading
 import time
 from typing import List, Dict, Optional
@@ -29,7 +30,8 @@ _STATE: dict = {
 }
 
 _STOP_TOKENS = ["<|im_end|>", "</think>"]
-
+MAX_OUTPUT_TOKENS = int(os.getenv("FORTIS_MAX_OUTPUT_TOKENS", "4096"))
+CUT_OFF_NOTICE = "\n\n**[Answer cut off at the length limit]**"
 
 def current_model_path() -> Optional[str]:
     """Path of the model that should be used, or None if none is available.
@@ -324,7 +326,7 @@ async def chat(
     # Resolve the default outside the executor closure: assigning to
     # max_tokens inside run() would make it a closure-local name and the
     # first read would raise UnboundLocalError.
-    limit = max_tokens if max_tokens is not None else (3072 if json_mode else 2048)
+    limit = max_tokens if max_tokens is not None else MAX_OUTPUT_TOKENS
 
     def run() -> str:
         out = _complete(llm, messages, temperature, limit)
@@ -332,6 +334,8 @@ async def chat(
         content = _clean(content)
         if json_mode:
             content = _extract_json_text(content)
+        if out["choices"][0].get("finish_reason") == "length" and not json_mode:
+            content += CUT_OFF_NOTICE
         return content
 
     return await loop.run_in_executor(None, run)
@@ -347,7 +351,7 @@ async def chat_stream(
 
     def run():
         try:
-            stream = _complete(llm, messages, temperature, 2048, stream=True)
+            stream = _complete(llm, messages, temperature, MAX_OUTPUT_TOKENS, stream=True)
             in_reasoning = False
             for part in stream:
                 delta = part["choices"][0].get("delta", {})
@@ -359,6 +363,8 @@ async def chat_stream(
                     loop.call_soon_threadsafe(queue.put_nowait, ("t", piece))
                 elif reasoning and not in_reasoning:
                     in_reasoning = True  # suppress reasoning from the UI stream
+                if part["choices"][0].get("finish_reason") == "length":
+                    loop.call_soon_threadsafe(queue.put_nowait, ("t", CUT_OFF_NOTICE))
             loop.call_soon_threadsafe(queue.put_nowait, ("done", ""))
         except Exception as e:
             loop.call_soon_threadsafe(queue.put_nowait, ("error", str(e)))
