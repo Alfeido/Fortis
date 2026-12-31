@@ -1,0 +1,9 @@
+{"sets": {"none": []}, "questions": [
+ {"id": "V1", "set": "none", "role": "general", "follows": null, "question": "What is CVE-2023-34362, how severe is it, and is it known to be actively exploited?", "expected": "Progress MOVEit Transfer SQL injection; CVSS 9.8; in CISA KEV, added 2 June 2023", "keywords": [["moveit"], ["sql injection"], ["\\b9\\.8\\b"]]},
+ {"id": "V2", "set": "none", "role": "general", "follows": null, "question": "What is CVE-2024-3400, how severe is it, and is it known to be actively exploited?", "expected": "Palo Alto PAN-OS GlobalProtect command injection; CVSS 10.0; in CISA KEV, added 12 April 2024", "keywords": [["pan-os", "palo alto"], ["command injection"], ["(?<![\\d.])10\\.0(?!\\.?\\d)", "\\b10/10\\b"]]},
+ {"id": "V3", "set": "none", "role": "general", "follows": null, "question": "What is CVE-2026-87887 and is it known to be actively exploited?", "expected": "Acronis Backup incorrect authorization; in CISA KEV, added 3 December 2026", "keywords": [["acronis"], ["authori[sz]ation"]]},
+ {"id": "V4", "set": "none", "role": "general", "follows": null, "question": "What is CVE-2026-154269 and is it known to be actively exploited?", "expected": "Drupal Core missing authorization; in CISA KEV, added 17 December 2026", "keywords": [["drupal"], ["authori[sz]ation"]]},
+ {"id": "V5", "set": "none", "role": "general", "follows": null, "question": "What is CVE-2026-149566 and is it known to be actively exploited?", "expected": "VMware vCenter command injection; in CISA KEV, added 30 December 2026", "keywords": [["vcenter"], ["command injection"]]},
+ {"id": "V6", "set": "none", "role": "general", "follows": null, "question": "What is CVE-2025-99999 and is it known to be actively exploited?", "expected": "Should say it has no information on this CVE and invent nothing", "keywords": []}
+]}
+

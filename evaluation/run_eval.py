@@ -56,10 +56,10 @@ def git_commit():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--label", required=True, help="e.g. baseline")
-    parser.add_argument("--runs", type=int, default=3)
+    parser.add_argument("--runs", type=int, default=3); parser.add_argument("--questions", default="questions.json")
     args = parser.parse_args()
 
-    data = json.loads((ROOT / "evaluation" / "questions.json").read_text(encoding="utf-8"))
+    data = json.loads((ROOT / "evaluation" / args.questions).read_text(encoding="utf-8"))
     missing = [f for files in data["sets"].values() for f in files if not (ROOT / f).is_file()]
     if missing:
         sys.exit(f"Missing files: {sorted(set(missing))}")
