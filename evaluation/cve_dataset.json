@@ -1,0 +1,761 @@
+{
+ "about": "Built by build_cve_dataset.py",
+ "kev_catalogue_version": "2026.12.31",
+ "seed": 2026,
+ "sets": {
+  "none": []
+ },
+ "questions": [
+  {
+   "id": "O01",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2023-26359, how severe is it, and is it known to be actively exploited?",
+   "expected": "Adobe ColdFusion Deserialization of Untrusted Data Vulnerability; CVSS 9.8; in CISA KEV, added 2023-08-21",
+   "keywords": [
+    [
+     "adobe",
+     "coldfusion"
+    ],
+    [
+     "deseriali[sz]"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2023-08-21",
+     "\\b0?21(?:st|nd|rd|th)?\\s+Aug(?:ust)?\\.?,?\\s+2023",
+     "Aug(?:ust)?\\.?\\s+0?21(?:st|nd|rd|th)?,?\\s+2023"
+    ]
+   ]
+  },
+  {
+   "id": "O02",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2019-1367, how severe is it, and is it known to be actively exploited?",
+   "expected": "Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability; CVSS 7.5; in CISA KEV, added 2021-11-03",
+   "keywords": [
+    [
+     "microsoft",
+     "internet\\ explorer"
+    ],
+    [
+     "memory[\\s-]+corruption"
+    ],
+    [
+     "(?<![\\d.])7\\.5(?!\\.?\\d)"
+    ],
+    [
+     "2021-11-03",
+     "\\b0?3(?:st|nd|rd|th)?\\s+Nov(?:ember)?\\.?,?\\s+2021",
+     "Nov(?:ember)?\\.?\\s+0?3(?:st|nd|rd|th)?,?\\s+2021"
+    ]
+   ]
+  },
+  {
+   "id": "O03",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2020-15415, how severe is it, and is it known to be actively exploited?",
+   "expected": "DrayTek Multiple Vigor Routers OS Command Injection Vulnerability; CVSS 9.8; in CISA KEV, added 2024-09-30",
+   "keywords": [
+    [
+     "draytek",
+     "multiple\\ vigor\\ routers"
+    ],
+    [
+     "command[\\s-]+injection"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2024-09-30",
+     "\\b0?30(?:st|nd|rd|th)?\\s+Sep(?:tember)?\\.?,?\\s+2024",
+     "Sep(?:tember)?\\.?\\s+0?30(?:st|nd|rd|th)?,?\\s+2024"
+    ]
+   ]
+  },
+  {
+   "id": "O04",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2016-4657, how severe is it, and is it known to be actively exploited?",
+   "expected": "Apple iOS Webkit Memory Corruption Vulnerability; CVSS 8.8; in CISA KEV, added 2022-05-24",
+   "keywords": [
+    [
+     "apple",
+     "ios"
+    ],
+    [
+     "memory[\\s-]+corruption"
+    ],
+    [
+     "(?<![\\d.])8\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2022-05-24",
+     "\\b0?24(?:st|nd|rd|th)?\\s+May,?\\s+2022",
+     "May\\s+0?24(?:st|nd|rd|th)?,?\\s+2022"
+    ]
+   ]
+  },
+  {
+   "id": "O05",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2021-1498, how severe is it, and is it known to be actively exploited?",
+   "expected": "Cisco HyperFlex HX Data Platform Command Injection Vulnerability; CVSS 9.8; in CISA KEV, added 2021-11-03",
+   "keywords": [
+    [
+     "cisco",
+     "hyperflex\\ hx"
+    ],
+    [
+     "command[\\s-]+injection"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2021-11-03",
+     "\\b0?3(?:st|nd|rd|th)?\\s+Nov(?:ember)?\\.?,?\\s+2021",
+     "Nov(?:ember)?\\.?\\s+0?3(?:st|nd|rd|th)?,?\\s+2021"
+    ]
+   ]
+  },
+  {
+   "id": "O06",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2021-40438, how severe is it, and is it known to be actively exploited?",
+   "expected": "Apache HTTP Server-Side Request Forgery (SSRF); CVSS 9.0; in CISA KEV, added 2021-12-01",
+   "keywords": [
+    [
+     "apache",
+     "apache"
+    ],
+    [
+     "server[\\s-]+side[\\s-]+request[\\s-]+forgery|\\bssrf\\b"
+    ],
+    [
+     "(?<![\\d.])9\\.0(?!\\.?\\d)"
+    ],
+    [
+     "2021-12-01",
+     "\\b0?1(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2021",
+     "Dec(?:ember)?\\.?\\s+0?1(?:st|nd|rd|th)?,?\\s+2021"
+    ]
+   ]
+  },
+  {
+   "id": "O07",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2021-3129, how severe is it, and is it known to be actively exploited?",
+   "expected": "Laravel Ignition File Upload Vulnerability; CVSS 9.8; in CISA KEV, added 2023-09-18",
+   "keywords": [
+    [
+     "laravel",
+     "ignition"
+    ],
+    [
+     "(unrestricted|arbitrary)[\\s\\w-]{0,20}upload|file[\\s-]+upload"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2023-09-18",
+     "\\b0?18(?:st|nd|rd|th)?\\s+Sep(?:tember)?\\.?,?\\s+2023",
+     "Sep(?:tember)?\\.?\\s+0?18(?:st|nd|rd|th)?,?\\s+2023"
+    ]
+   ]
+  },
+  {
+   "id": "O08",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2020-17463, how severe is it, and is it known to be actively exploited?",
+   "expected": "Fuel CMS SQL Injection Vulnerability; CVSS 9.8; in CISA KEV, added 2021-12-10",
+   "keywords": [
+    [
+     "fuel\\ cms",
+     "fuel\\ cms"
+    ],
+    [
+     "sql[\\s-]+injection"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2021-12-10",
+     "\\b0?10(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2021",
+     "Dec(?:ember)?\\.?\\s+0?10(?:st|nd|rd|th)?,?\\s+2021"
+    ]
+   ]
+  },
+  {
+   "id": "O09",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2023-22515, how severe is it, and is it known to be actively exploited?",
+   "expected": "Atlassian Confluence Data Center and Server Broken Access Control Vulnerability; CVSS 9.8; in CISA KEV, added 2023-10-05",
+   "keywords": [
+    [
+     "atlassian",
+     "confluence\\ data\\ center\\ and\\ server"
+    ],
+    [
+     "access[\\s-]+control"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2023-10-05",
+     "\\b0?5(?:st|nd|rd|th)?\\s+Oct(?:ober)?\\.?,?\\s+2023",
+     "Oct(?:ober)?\\.?\\s+0?5(?:st|nd|rd|th)?,?\\s+2023"
+    ]
+   ]
+  },
+  {
+   "id": "O10",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2024-7593, how severe is it, and is it known to be actively exploited?",
+   "expected": "Ivanti Virtual Traffic Manager Authentication Bypass Vulnerability; CVSS 9.8; in CISA KEV, added 2024-09-24",
+   "keywords": [
+    [
+     "ivanti",
+     "virtual\\ traffic\\ manager"
+    ],
+    [
+     "authentication[\\s-]+bypass|bypass\\w*[\\s\\w-]{0,30}authentication"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2024-09-24",
+     "\\b0?24(?:st|nd|rd|th)?\\s+Sep(?:tember)?\\.?,?\\s+2024",
+     "Sep(?:tember)?\\.?\\s+0?24(?:st|nd|rd|th)?,?\\s+2024"
+    ]
+   ]
+  },
+  {
+   "id": "O11",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2022-41223, how severe is it, and is it known to be actively exploited?",
+   "expected": "Mitel MiVoice Connect Code Injection Vulnerability; CVSS 6.8; in CISA KEV, added 2023-02-21",
+   "keywords": [
+    [
+     "mitel",
+     "mivoice\\ connect"
+    ],
+    [
+     "code[\\s-]+injection"
+    ],
+    [
+     "(?<![\\d.])6\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2023-02-21",
+     "\\b0?21(?:st|nd|rd|th)?\\s+Feb(?:ruary)?\\.?,?\\s+2023",
+     "Feb(?:ruary)?\\.?\\s+0?21(?:st|nd|rd|th)?,?\\s+2023"
+    ]
+   ]
+  },
+  {
+   "id": "O12",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2024-8956, how severe is it, and is it known to be actively exploited?",
+   "expected": "PTZOptics PT30X-SDI/NDI Cameras Authentication Bypass Vulnerability; CVSS 9.1; in CISA KEV, added 2024-11-04",
+   "keywords": [
+    [
+     "ptzoptics",
+     "pt30x\\-sdi/ndi\\ cameras"
+    ],
+    [
+     "authentication[\\s-]+bypass|bypass\\w*[\\s\\w-]{0,30}authentication"
+    ],
+    [
+     "(?<![\\d.])9\\.1(?!\\.?\\d)"
+    ],
+    [
+     "2024-11-04",
+     "\\b0?4(?:st|nd|rd|th)?\\s+Nov(?:ember)?\\.?,?\\s+2024",
+     "Nov(?:ember)?\\.?\\s+0?4(?:st|nd|rd|th)?,?\\s+2024"
+    ]
+   ]
+  },
+  {
+   "id": "O13",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2020-8195, how severe is it, and is it known to be actively exploited?",
+   "expected": "Citrix ADC, Gateway, and SD-WAN WANOP Appliance Information Disclosure Vulnerability; CVSS 6.5; in CISA KEV, added 2021-11-03",
+   "keywords": [
+    [
+     "citrix",
+     "application\\ delivery\\ controller\\ \\(adc\\),\\ gateway,\\ and\\ sd\\-wan\\ wanop\\ appliance"
+    ],
+    [
+     "(information|data)[\\s-]+(disclosure|exposure|leak)"
+    ],
+    [
+     "(?<![\\d.])6\\.5(?!\\.?\\d)"
+    ],
+    [
+     "2021-11-03",
+     "\\b0?3(?:st|nd|rd|th)?\\s+Nov(?:ember)?\\.?,?\\s+2021",
+     "Nov(?:ember)?\\.?\\s+0?3(?:st|nd|rd|th)?,?\\s+2021"
+    ]
+   ]
+  },
+  {
+   "id": "O14",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2019-0344, how severe is it, and is it known to be actively exploited?",
+   "expected": "SAP Commerce Cloud Deserialization of Untrusted Data Vulnerability; CVSS 9.8; in CISA KEV, added 2024-09-30",
+   "keywords": [
+    [
+     "sap",
+     "commerce\\ cloud"
+    ],
+    [
+     "deseriali[sz]"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2024-09-30",
+     "\\b0?30(?:st|nd|rd|th)?\\s+Sep(?:tember)?\\.?,?\\s+2024",
+     "Sep(?:tember)?\\.?\\s+0?30(?:st|nd|rd|th)?,?\\s+2024"
+    ]
+   ]
+  },
+  {
+   "id": "O15",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2021-44207, how severe is it, and is it known to be actively exploited?",
+   "expected": "Acclaim Systems USAHERDS Use of Hard-Coded Credentials Vulnerability; CVSS 8.1; in CISA KEV, added 2024-12-23",
+   "keywords": [
+    [
+     "acclaim\\ systems",
+     "usaherds"
+    ],
+    [
+     "hard[\\s-]*coded"
+    ],
+    [
+     "(?<![\\d.])8\\.1(?!\\.?\\d)"
+    ],
+    [
+     "2024-12-23",
+     "\\b0?23(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2024",
+     "Dec(?:ember)?\\.?\\s+0?23(?:st|nd|rd|th)?,?\\s+2024"
+    ]
+   ]
+  },
+  {
+   "id": "R01",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-142383, how severe is it, and is it known to be actively exploited?",
+   "expected": "Fortinet FortiWeb Path Traversal Vulnerability; CVSS 9.8; in CISA KEV, added 2026-12-16",
+   "keywords": [
+    [
+     "fortinet",
+     "fortiweb"
+    ],
+    [
+     "(path|directory)[\\s-]+traversal"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-16",
+     "\\b0?16(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?16(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R02",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-144435, how severe is it, and is it known to be actively exploited?",
+   "expected": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability; CVSS 6.5; in CISA KEV, added 2026-12-09",
+   "keywords": [
+    [
+     "f5",
+     "ai\\ guardrails\\ and\\ red\\ team"
+    ],
+    [
+     "server[\\s-]+side[\\s-]+request[\\s-]+forgery|\\bssrf\\b"
+    ],
+    [
+     "(?<![\\d.])6\\.5(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-09",
+     "\\b0?9(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?9(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R03",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-156441, how severe is it, and is it known to be actively exploited?",
+   "expected": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability; CVSS 9.1; in CISA KEV, added 2026-12-23",
+   "keywords": [
+    [
+     "quantum",
+     "catdv"
+    ],
+    [
+     "missing[\\s-]+authentication|without[\\s\\w-]{0,20}authentication|unauthenticated"
+    ],
+    [
+     "(?<![\\d.])9\\.1(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-23",
+     "\\b0?23(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?23(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R04",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-104935, how severe is it, and is it known to be actively exploited?",
+   "expected": "Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability; CVSS 8.6; in CISA KEV, added 2026-10-13",
+   "keywords": [
+    [
+     "ivanti",
+     "connect\\ secure"
+    ],
+    [
+     "authentication[\\s-]+bypass|bypass\\w*[\\s\\w-]{0,30}authentication"
+    ],
+    [
+     "(?<![\\d.])8\\.6(?!\\.?\\d)"
+    ],
+    [
+     "2026-10-13",
+     "\\b0?13(?:st|nd|rd|th)?\\s+Oct(?:ober)?\\.?,?\\s+2026",
+     "Oct(?:ober)?\\.?\\s+0?13(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R05",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-139934, how severe is it, and is it known to be actively exploited?",
+   "expected": "Microsoft Azure API Management Incorrect Authorization Vulnerability; CVSS 9.8; in CISA KEV, added 2026-12-04",
+   "keywords": [
+    [
+     "microsoft",
+     "azure\\ api\\ management\\ \\(apim\\)"
+    ],
+    [
+     "authori[sz]ation"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-04",
+     "\\b0?4(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?4(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R06",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2025-29927, how severe is it, and is it known to be actively exploited?",
+   "expected": "Vercel Next.js Improper Authorization Vulnerability; CVSS 9.1; in CISA KEV, added 2026-12-16",
+   "keywords": [
+    [
+     "vercel",
+     "next\\.js"
+    ],
+    [
+     "authori[sz]ation"
+    ],
+    [
+     "(?<![\\d.])9\\.1(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-16",
+     "\\b0?16(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?16(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R07",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-116606, how severe is it, and is it known to be actively exploited?",
+   "expected": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability; CVSS 9.8; in CISA KEV, added 2026-11-10",
+   "keywords": [
+    [
+     "barracuda\\ networks",
+     "barracuda\\ email\\ security\\ gateway\\ \\(esg\\)"
+    ],
+    [
+     "authentication[\\s-]+bypass|bypass\\w*[\\s\\w-]{0,30}authentication"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2026-11-10",
+     "\\b0?10(?:st|nd|rd|th)?\\s+Nov(?:ember)?\\.?,?\\s+2026",
+     "Nov(?:ember)?\\.?\\s+0?10(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R08",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-102764, how severe is it, and is it known to be actively exploited?",
+   "expected": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability; CVSS 9.8; in CISA KEV, added 2026-10-16",
+   "keywords": [
+    [
+     "beyondtrust",
+     "remote\\ support"
+    ],
+    [
+     "authentication[\\s-]+bypass|bypass\\w*[\\s\\w-]{0,30}authentication"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2026-10-16",
+     "\\b0?16(?:st|nd|rd|th)?\\s+Oct(?:ober)?\\.?,?\\s+2026",
+     "Oct(?:ober)?\\.?\\s+0?16(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R09",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-131524, how severe is it, and is it known to be actively exploited?",
+   "expected": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability; CVSS 10.0; in CISA KEV, added 2026-12-16",
+   "keywords": [
+    [
+     "cisco",
+     "secure\\ firewall\\ adaptive\\ security\\ appliance\\ \\(asa\\)\\ software\\ and\\ secure\\ firewall\\ threat\\ defense\\ \\(ftd\\)\\ software"
+    ],
+    [
+     "buffer[\\s-]+overflow"
+    ],
+    [
+     "(?<![\\d.])10\\.0(?!\\.?\\d)",
+     "(?<![\\d.])10/10"
+    ],
+    [
+     "2026-12-16",
+     "\\b0?16(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?16(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R10",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2025-4388, how severe is it, and is it known to be actively exploited?",
+   "expected": "Liferay Portal and DXP Cross-Site Scripting Vulnerability; CVSS 6.1; in CISA KEV, added 2026-12-16",
+   "keywords": [
+    [
+     "liferay",
+     "portal\\ and\\ dxp"
+    ],
+    [
+     "cross[\\s-]+site[\\s-]+scripting|\\bxss\\b"
+    ],
+    [
+     "(?<![\\d.])6\\.1(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-16",
+     "\\b0?16(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?16(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R11",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-146879, how severe is it, and is it known to be actively exploited?",
+   "expected": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability; CVSS 6.5; in CISA KEV, added 2026-12-18",
+   "keywords": [
+    [
+     "mitel",
+     "micollab"
+    ],
+    [
+     "hard[\\s-]*coded"
+    ],
+    [
+     "(?<![\\d.])6\\.5(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-18",
+     "\\b0?18(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?18(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R12",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-160619, how severe is it, and is it known to be actively exploited?",
+   "expected": "PaperCut MF Deserialization of Untrusted Data Vulnerability; CVSS 9.8; in CISA KEV, added 2026-12-30",
+   "keywords": [
+    [
+     "papercut",
+     "mf"
+    ],
+    [
+     "deseriali[sz]"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-30",
+     "\\b0?30(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?30(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R13",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-58073, how severe is it, and is it known to be actively exploited?",
+   "expected": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability; CVSS 9.8; in CISA KEV, added 2026-12-16",
+   "keywords": [
+    [
+     "veeam",
+     "service\\ provider\\ console"
+    ],
+    [
+     "authentication[\\s-]+bypass|bypass\\w*[\\s\\w-]{0,30}authentication"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2026-12-16",
+     "\\b0?16(?:st|nd|rd|th)?\\s+Dec(?:ember)?\\.?,?\\s+2026",
+     "Dec(?:ember)?\\.?\\s+0?16(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R14",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-115731, how severe is it, and is it known to be actively exploited?",
+   "expected": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability; CVSS 9.9; in CISA KEV, added 2026-11-17",
+   "keywords": [
+    [
+     "perforce",
+     "puppet\\ enterprise"
+    ],
+    [
+     "deseriali[sz]"
+    ],
+    [
+     "(?<![\\d.])9\\.9(?!\\.?\\d)"
+    ],
+    [
+     "2026-11-17",
+     "\\b0?17(?:st|nd|rd|th)?\\s+Nov(?:ember)?\\.?,?\\s+2026",
+     "Nov(?:ember)?\\.?\\s+0?17(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  },
+  {
+   "id": "R15",
+   "set": "none",
+   "role": "general",
+   "follows": null,
+   "question": "What is CVE-2026-123890, how severe is it, and is it known to be actively exploited?",
+   "expected": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability; CVSS 9.8; in CISA KEV, added 2026-11-20",
+   "keywords": [
+    [
+     "broadcom",
+     "vmware\\ vcenter"
+    ],
+    [
+     "authentication[\\s-]+bypass|bypass\\w*[\\s\\w-]{0,30}authentication"
+    ],
+    [
+     "(?<![\\d.])9\\.8(?!\\.?\\d)"
+    ],
+    [
+     "2026-11-20",
+     "\\b0?20(?:st|nd|rd|th)?\\s+Nov(?:ember)?\\.?,?\\s+2026",
+     "Nov(?:ember)?\\.?\\s+0?20(?:st|nd|rd|th)?,?\\s+2026"
+    ]
+   ]
+  }
+ ]
+}
