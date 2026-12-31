@@ -1,0 +1,5 @@
+﻿label,commit,id,name,passed,risk_rating,expected_rating,findings_reported,expected_found,missed,latency_s,report_file,error
+longer_output,bf7a875,R1,Firewall config,True,Critical,Critical,7,10/10,,28.8,eval-report-r1_20261231131928_2e2d47.docx,
+longer_output,bf7a875,R2,IAM policy,False,Critical,Critical,5,6/10,createuser; secretsmanager; \bkms\b; lambda,18.84,eval-report-r2_20261231131949_7dfd23.docx,
+longer_output,bf7a875,R3,Vulnerable app,False,Critical,Critical,12,11/12,rate.?limit,30.58,eval-report-r3_20261231132020_ae3b69.docx,
+longer_output,bf7a875,R4,Four-flaw SSH config,False,Critical,Critical/High,6,3/4,passwordauthentication,15.21,eval-report-r4_20261231132036_c83818.docx,
